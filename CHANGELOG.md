@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.59](https://github.com/Kong/volcano-agentic-plugins/compare/v0.2.58...v0.2.59) (2026-12-01)
+
+
+### Bug Fixes
+
+* **skills:** sync volcano-skills submodule to 1ad2086 ([#185](https://github.com/Kong/volcano-agentic-plugins/issues/185)) ([07db5c6](https://github.com/Kong/volcano-agentic-plugins/commit/07db5c62c20bc236b3c579b6e5a6e9a733c13c07))
+
 ## [0.2.58](https://github.com/Kong/volcano-agentic-plugins/compare/v0.2.57...v0.2.58) (2026-11-25)
 
 
